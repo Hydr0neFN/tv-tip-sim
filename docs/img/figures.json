@@ -1,0 +1,42 @@
+{
+ "tipping": {
+  "source": "computed from index.html: front pivot distance / centre-of-mass height, default sliders, thin board",
+  "sizes": [
+   43,
+   50,
+   55,
+   65,
+   75
+  ],
+  "series": {
+   "On its own feet": [
+    0.303,
+    0.289,
+    0.293,
+    0.298,
+    0.302
+   ],
+   "Board + rope": [
+    0.379,
+    0.35,
+    0.344,
+    0.334,
+    0.326
+   ],
+   "Pedestal stand": [
+    0.431,
+    0.32,
+    0.259,
+    0.198,
+    0.161
+   ],
+   "Stand bolted to 18 mm board": [
+    1.391,
+    1.064,
+    0.866,
+    0.66,
+    0.535
+   ]
+  }
+ }
+}
