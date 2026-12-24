@@ -23,3 +23,5 @@ What decides tipping is how far the pivot is from the centre of mass, horizontal
 A rigid block rocking about its front or rear edge, driven by a sine wave that ramps up, holds and dies out over 7 seconds. Masses and dimensions are estimates, and sliding of the whole set is not modelled. Rocking is chaotic, so two similar setups can end up opposite ways round; compare the g values on the cards, where higher is steadier.
 
 Treat it as a way to see the mechanism. Measure your own TV and stand, and follow the maker's anti-tip instructions.
+
+License: MIT
